@@ -1,0 +1,9 @@
+# Data files
+*.pkl
+*.csv
+*.json
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
