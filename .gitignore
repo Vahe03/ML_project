@@ -1,6 +1,5 @@
 # Data files
 *.pkl
-*.csv
 *.json
 
 # Python environment
